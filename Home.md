@@ -35,6 +35,9 @@ Mount your sensor to the energy meter and connect it to your Arduino circuit. No
 
 ![Trigger levels diagram](images/triggerlevels.png)
 
-While the energy meter is running, you should see distinct pulses in your diagram. Now define an upper and lower trigger level, with some safety margin. In my case, I decided to go for 200 as lower trigger level and 550 as upper trigger level. To finally set this value, Cancel raw data mode by sending "C" and finally send the command "S 200 550" (replace the numbers with the ones you need).
+While the energy meter is running, you should see distinct pulses in your diagram. Now define an upper and lower trigger level, with some safety margin. In my case, I decided to go for 200 as lower trigger level and 550 as upper trigger level. To finally set this value, Cancel raw data mode by sending "C" and finally send the command "S 200 550" (replace the numbers with the ones you need) to store the trigger levels to EEPROM.
 
+## Working with the trigger events
+
+After correctly calibrating your sensor, the serial output will report a "0" for a rising edge on the LED brightness and an "1" for a falling edge. Example software to detect those is provided in the respository (written by Martin Kompf).
 
