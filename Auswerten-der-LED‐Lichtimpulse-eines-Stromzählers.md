@@ -1,3 +1,5 @@
+[This page in English](Home)
+
 ![Photo of the mounted sensor](images/digital_meter.jpg)
 
 Moderne digitale Stromzähler haben normalerweise eine LED die den Energieverbrauch darstellt. Normalerweise ist die Anzahl von Impulsen in der Nähe dieser LED vermerkt. Zum Beispiel "1000 Pulse / kWh". Sollte die LED scheinbar keine Pulse ausgeben, dann ist es möglich, dass diese unsichtbares infrarotes Licht abgibt. Mit einem Arduino ist es möglich diese Impulse auszuwerten.
