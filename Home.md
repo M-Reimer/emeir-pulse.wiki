@@ -1,4 +1,4 @@
-# Reading the LED light pulses from an energy meter
+# Reading the LED light pulses from an electricity meter
 
 ![Photo of the mounted sensor](images/digital_meter.jpg)
 
@@ -8,7 +8,7 @@ Modern digital meters usually have a LED which reports energy usage. Usually the
 
 ![Circuit diagram](images/pulsesensor.png)
 
-The light pulses are detected with a photo transistor. In my case the SFH309FA, which is an infrared only detector. I used this part as my energy meter sends its pulses with infrared light. If yours uses visible light (for example red), you have to use a photo transistor which is sensitive to visible light. The 2k2 ohms resistor translates the current through the photo transistor into a voltage which can be detected on the analog pin A7.
+The light pulses are detected with a photo transistor. In my case the SFH309FA, which is an infrared only detector. I used this part as my electricity meter sends its pulses with infrared light. If yours uses visible light (for example red), you have to use a photo transistor which is sensitive to visible light. The 2k2 ohms resistor translates the current through the photo transistor into a voltage which can be detected on the analog pin A7.
 
 The LED and the 560 ohms resistor are used for visual feedback, so you can see that the calibration is done correctly and pulses are detected. This feedback LED "mirrors" pulses that are actually handled. Meaning that skipped pulses (configuration constant "pulsesToSkip") are not displayed here.
 
@@ -31,11 +31,11 @@ In mode "D" the raw values are reported. This is mainly used for calibration. "T
 
 If your meter uses high pulse rates, like 5000 pulses per kWh in my case, it may be needed to increase the serial baud rate to not loose information in raw data mode. An alternative "Serial.begin" command is provided in the source code.
 
-Mount your sensor to the energy meter and connect it to your Arduino circuit. Now connect your Arduino to a PC and open the Arduino Serial Monitor. At first send "C" to enter command mode. then send "D" to get raw data. If you disable "Auto Scroll", then you can copy and paste your values to a spreadsheet software, like LibreOffice Calc, to create a diagram.
+Mount your sensor to the electricity meter and connect it to your Arduino circuit. Now connect your Arduino to a PC and open the Arduino Serial Monitor. At first send "C" to enter command mode. then send "D" to get raw data. If you disable "Auto Scroll", then you can copy and paste your values to a spreadsheet software, like LibreOffice Calc, to create a diagram.
 
 ![Trigger levels diagram](images/triggerlevels.png)
 
-While the energy meter is running, you should see distinct pulses in your diagram. Now define an upper and lower trigger level, with some safety margin. In my case, I decided to go for 200 as lower trigger level and 550 as upper trigger level. To finally set this value, Cancel raw data mode by sending "C" and finally send the command "S 200 550" (replace the numbers with the ones you need) to store the trigger levels to EEPROM.
+While the electricity meter is running, you should see distinct pulses in your diagram. Now define an upper and lower trigger level, with some safety margin. In my case, I decided to go for 200 as lower trigger level and 550 as upper trigger level. To finally set this value, Cancel raw data mode by sending "C" and finally send the command "S 200 550" (replace the numbers with the ones you need) to store the trigger levels to EEPROM.
 
 ## Working with the trigger events
 
