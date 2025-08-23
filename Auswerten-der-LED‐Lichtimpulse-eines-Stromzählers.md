@@ -29,7 +29,7 @@ Im Modus "D" werden rohe Werte ausgegeben. Das wird hauptsächlich für die Kali
 
 ## Kalibrierung
 
-Wenn der Stromzähler eine ohne Impulsrate hat, wie 5000 Impulse pro kWh in meinem Fall, dann kann es nötig sein, dass die serielle Baud-Rate erhöht werden muss damit keine Information im "Raw Data Mode" verloren geht. Eine alternative "Serial.begin"-Zeile ist im Quellcode vorbereitet.
+Wenn der Stromzähler eine hohe Impulsrate hat, wie 5000 Impulse pro kWh in meinem Fall, dann kann es nötig sein, dass die serielle Baud-Rate erhöht werden muss damit keine Information im "Raw Data Mode" verloren geht. Eine alternative "Serial.begin"-Zeile ist im Quellcode vorbereitet.
 
 Den Sensor an seiner Position anbringen und mit der Arduino-Schaltung verbinden. Nun den Arduino mit einem PC verbinden und den Arduino Serial Monitor öffnen. Zunächst ein "C" senden um in den Befehlsmodus zu wechseln. Dann ein "D" senden um rohe Daten zu erhalten. Wenn "Auto Scroll" deaktiviert wird können die Werte mit Copy&Paste in eine Tabellenkalkulation wie LibreOffice Calc übernommen werden um ein Diagramm daraus zu erstellen.
 
