@@ -1,4 +1,5 @@
 # Reading the LED light pulses from an electricity meter
+
 [Diese Seite in Deutsch](Auswerten der LED‐Lichtimpulse eines Stromzählers)
 
 ![Photo of the mounted sensor](images/digital_meter.jpg)
