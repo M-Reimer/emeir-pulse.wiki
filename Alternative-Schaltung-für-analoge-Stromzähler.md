@@ -1,7 +1,7 @@
 **Folgender Schaltungsvorschlag betrifft das Original-Projekt von Martin Kompf und nicht meine Variante für digitale Stromzähler.**
 **Sein Projekt ist hier gehostet: https://github.com/skaringa/emeir**
 
-Für meine Zwecke habe ich die Schaltung wie folgt um zwei weitere Bauteile (Transistor und Basiswiderstand) ergänzt
+Für meine Zwecke habe ich seine Schaltung wie folgt um zwei weitere Bauteile (Transistor und Basiswiderstand) ergänzt
 
 [[images/reflsensor.png|alt=Schaltplan]]
 
